@@ -1648,5 +1648,12 @@ const CHANGELOG = [
     notes: [
       "「UraNai+(うらないプラス)」の説明を最新に(タイプ診断と、名前で占う相性診断の2つにしぼり、シンプルなデザインになった)"
     ]
+  },
+  {
+    version: "1.225.2",
+    date: "2026-11-29",
+    notes: [
+      "Google などでログインしたあと、HomePageCreator(homepage-creator.vercel.app)に戻れるようにした(戻り先の許可リストに追加)"
+    ]
   }
 ];
