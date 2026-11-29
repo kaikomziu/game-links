@@ -1655,5 +1655,12 @@ const CHANGELOG = [
     notes: [
       "Google などでログインしたあと、HomePageCreator(homepage-creator.vercel.app)に戻れるようにした(戻り先の許可リストに追加)"
     ]
+  },
+  {
+    version: "1.225.3",
+    date: "2026-11-29",
+    notes: [
+      "HomePageCreator の名前が QuickSiteBuilder に変わり、新しい URL(quicksite-builder.vercel.app)からもログイン後に戻れるようにした"
+    ]
   }
 ];
