@@ -6,6 +6,19 @@
 // 不具合のあるゲームは maintenance: "理由メモ" を付けると「メンテナンス中」表示になり、一覧からプレイできなくなる(直ったら削除する)。
 const GAMES = [
   {
+    id: "gd-nihongo-input",
+    added: "2026-12-05",
+    kind: "mod",
+    beta: true,
+    platform: "Geometry Dash(Geode)",
+    action: "ダウンロードへ →",
+    title: "Nihongo Input",
+    emoji: "🈁",
+    tags: ["ツール"],
+    desc: "Geometry Dash(Windows版)で日本語を打てるようにして、ゲームの中で表示もできるGeode用MOD。コメント欄などの入力欄で、Microsoft IMEやGoogle日本語入力を使ってそのまま日本語を入力できる。日本語はサーバーに送れる英数字の形にして保存するので、MODを入れている人同士なら日本語で読める。入れていない人には「{kon'nichiha}」のようなローマ字で見える(漢字は読みとコードの形)。日本語はWindowsのフォントで描き、フォントの種類・大きさ・黒フチを設定で変えられる。Backspaceで1文字ずつ消せて、日本語の貼り付けにも対応。Geode v6.1.0 / GD 2.2091用の試験版で、Geodeの公式MOD一覧には載っていない。MITライセンスのオープンソース。",
+    url: "https://github.com/kaikomziu/gd-nihongo-input/releases/latest"
+  },
+  {
     id: "uranai-plus",
     added: "2026-11-25",
     kind: "app",

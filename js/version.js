@@ -1662,5 +1662,12 @@ const CHANGELOG = [
     notes: [
       "HomePageCreator の名前が QuickSiteBuilder に変わり、新しい URL(quicksite-builder.vercel.app)からもログイン後に戻れるようにした"
     ]
+  },
+  {
+    version: "1.226.0",
+    date: "2026-12-05",
+    notes: [
+      "「ソフト・MOD」にGeometry Dash用MOD「Nihongo Input」(試験版)を追加。ゲーム内で日本語を入力・表示できる"
+    ]
   }
 ];
