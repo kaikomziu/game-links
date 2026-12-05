@@ -1669,5 +1669,12 @@ const CHANGELOG = [
     notes: [
       "「ソフト・MOD」にGeometry Dash用MOD「Nihongo Input」(試験版)を追加。ゲーム内で日本語を入力・表示できる"
     ]
+  },
+  {
+    version: "1.227.0",
+    date: "2026-12-05",
+    notes: [
+      "Geometry Dash用MOD「Nihongo Input」の名前を「karuwaka super mod++」に変更"
+    ]
   }
 ];
