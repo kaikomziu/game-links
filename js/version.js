@@ -1676,5 +1676,12 @@ const CHANGELOG = [
     notes: [
       "Geometry Dash用MOD「Nihongo Input」の名前を「karuwaka super mod++」に変更"
     ]
+  },
+  {
+    version: "1.228.0",
+    date: "2026-12-08",
+    notes: [
+      "キャラで戦うタイピング対戦ゲーム「KEY BATTLER」を追加。CPU 戦・挑戦の塔・オンライン対戦・ランキングつき"
+    ]
   }
 ];
