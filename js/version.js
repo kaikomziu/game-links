@@ -1683,5 +1683,12 @@ const CHANGELOG = [
     notes: [
       "キャラで戦うタイピング対戦ゲーム「KEY BATTLER」を追加。CPU 戦・挑戦の塔・オンライン対戦・ランキングつき"
     ]
+  },
+  {
+    version: "1.229.0",
+    date: "2026-12-10",
+    notes: [
+      "「LiteMessages」の公開場所を移したので、リンクを新しいアドレス（lite-messages.vercel.app）に変更"
+    ]
   }
 ];

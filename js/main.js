@@ -152,7 +152,7 @@ const GAMES = [
     emoji: "💬",
     tags: ["ツール"],
     desc: "友だちとの会話をシンプルに楽しめるWebメッセージアプリ。@lite.m形式のログインIDとパスワードでアカウントを作成し、表示名と友だち追加用IDを設定できる。IDで友だちを追加するとリアルタイムでメッセージをやりとりでき、ブラウザー通知にも対応(通知の許可が必要)。PC・スマホから利用可能。",
-    url: "https://lite-messages.edgeone.cool/"
+    url: "https://lite-messages.vercel.app/"
   },
   {
     id: "app-recorder",
