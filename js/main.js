@@ -6,6 +6,19 @@
 // 不具合のあるゲームは maintenance: "理由メモ" を付けると「メンテナンス中」表示になり、一覧からプレイできなくなる(直ったら削除する)。
 const GAMES = [
   {
+    id: "town-of-host-kr",
+    added: "2026-12-30",
+    beta: true,
+    kind: "mod",
+    platform: "Among Us",
+    action: "公式サイトへ →",
+    title: "TownOfHost-KR",
+    emoji: "🧑‍🚀",
+    tags: ["ツール"],
+    desc: "Among UsのホストMOD「TownOfHost」の非公式フォーク(読み:タウンオブホストケーアール)。部屋主が入れると、たくさんの追加役職で遊べる。称号と戦績、定型文や便利なチャットコマンド、見やすい役職の設定画面つき。公式サイトでは、役職wiki・部屋募集・称号と戦績の確認・困ったときの対処が見られる。BepInEx入りのzipもあるので、コピーしたゲームのフォルダに展開するだけで始められる。Among Us 2026.9.29(v19)以降に対応。予備版で、追加した役職などの多くはゲーム内では未確認。TownOfHostの開発者・Innerslothとは関係がなく、不具合を本家に報告しないこと。ライセンスはGPL-3.0。AI(Claude Code)で作成。",
+    url: "https://kaikomziu.github.io/TownOfHost-KR/"
+  },
+  {
     id: "key-battler",
     added: "2026-12-08",
     title: "KEY BATTLER",

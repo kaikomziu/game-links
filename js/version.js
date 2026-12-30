@@ -1690,5 +1690,12 @@ const CHANGELOG = [
     notes: [
       "「LiteMessages」の公開場所を移したので、リンクを新しいアドレス（lite-messages.vercel.app）に変更"
     ]
+  },
+  {
+    version: "1.230.0",
+    date: "2026-12-30",
+    notes: [
+      "Among Us用のホストMOD「TownOfHost-KR」を追加。追加役職で遊べる非公式フォークで、公式サイトから役職の確認や部屋募集ができます"
+    ]
   }
 ];
