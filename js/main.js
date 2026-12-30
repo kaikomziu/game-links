@@ -6,6 +6,18 @@
 // 不具合のあるゲームは maintenance: "理由メモ" を付けると「メンテナンス中」表示になり、一覧からプレイできなくなる(直ったら削除する)。
 const GAMES = [
   {
+    id: "pystep",
+    added: "2026-12-31",
+    kind: "app",
+    platform: "Web",
+    action: "サイトを見る →",
+    title: "PyStep",
+    emoji: "🐍",
+    tags: ["その他"],
+    desc: "一から Python を学べるサイト(読み:パイステップ)。全10章・32レッスンを、説明を読んでコードを書き、ブラウザでそのまま実行して答え合わせできる。インストールは不要。Luau や Scratch でのたとえ付きで、エラーは日本語で説明してくれる。かるわかGAMESアカウントでログインすると、進み具合がクラウドに保存される。AI(Claude Code)で作成。",
+    url: "https://kaikomziu.github.io/pystep/"
+  },
+  {
     id: "town-of-host-kr",
     added: "2026-12-30",
     beta: true,
